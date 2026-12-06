@@ -244,20 +244,71 @@
         display: none;
       }
     }
+    /* Layout of the portrait and introduction */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Portrait appearance */
+.profile-photo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 4px solid #b6e5e9;
+}
+
+/* Allow the text area to shrink within the layout */
+.hero-text {
+  min-width: 0;
+}
+
+/* Stack the portrait and text on smaller screens */
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .profile-photo {
+    width: 150px;
+    height: 150px;
+  }
+}
   </style>
 </head>
 
 <body>
   <header>
-    <div class="container">
-      <p class="eyebrow">Research · Discovery · Collaboration</p>
+  <div class="container hero">
+
+    <img
+      class="profile-photo"
+      src="profile.jpg"
+      alt="Portrait of Bibek Bhattachan"
+    >
+
+    <div class="hero-text">
+      <p class="eyebrow">
+        Research · Discovery · Collaboration
+      </p>
+
       <h1>Bibek Bhattachan</h1>
+
       <p class="subtitle">
         PhD candidate working across microbiology,
         immunology, and host–pathogen interactions.
       </p>
     </div>
-  </header>
+
+  </div>
+</header>
 
   <nav aria-label="Main navigation">
     <div class="container nav-links">
