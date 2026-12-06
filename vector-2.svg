@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#f7f4ec"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#444" text-anchor="middle">
+    <g id="tick">
+      <ellipse cx="0" cy="0" rx="1" ry="1" fill="none"/>
+    </g>
+    <g transform="translate(110 200)">
+      <g stroke="#3b2a22" stroke-width="2" fill="none" stroke-linecap="round">
+        <path d="M-12 -8 L-35 -22"/><path d="M-12 0 L-38 0"/><path d="M-12 8 L-35 24"/>
+        <path d="M12 -8 L35 -22"/><path d="M12 0 L38 0"/><path d="M12 8 L35 24"/>
+      </g>
+      <ellipse rx="13" ry="16" fill="#b5543a"/>
+      <text y="80">Larva</text>
+    </g>
+    <g transform="translate(260 200)">
+      <g stroke="#3b2a22" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M-18 -12 L-52 -34"/><path d="M-20 -3 L-56 -6"/><path d="M-20 6 L-54 24"/><path d="M-16 14 L-40 44"/>
+        <path d="M18 -12 L52 -34"/><path d="M20 -3 L56 -6"/><path d="M20 6 L54 24"/><path d="M16 14 L40 44"/>
+      </g>
+      <ellipse rx="20" ry="26" fill="#a54a30"/>
+      <text y="95">Nymph</text>
+    </g>
+    <g transform="translate(560 200) scale(-1 1)"></g>
+    <g transform="translate(410 200)">
+      <g stroke="#3b2a22" stroke-width="4" fill="none" stroke-linecap="round">
+        <path d="M-26 -16 L-70 -44"/><path d="M-28 -4 L-76 -8"/><path d="M-28 8 L-74 32"/><path d="M-22 18 L-52 58"/>
+        <path d="M26 -16 L70 -44"/><path d="M28 -4 L76 -8"/><path d="M28 8 L74 32"/><path d="M22 18 L52 58"/>
+      </g>
+      <ellipse rx="28" ry="38" fill="#8f3a22"/>
+      <path d="M-20 -22 Q0 -40 20 -22 L14 6 Q0 14 -14 6Z" fill="#2c1b14"/>
+      <text y="110">Adult male</text>
+    </g>
+    <g transform="translate(530 200)">
+      <g stroke="#3b2a22" stroke-width="4" fill="none" stroke-linecap="round">
+        <path d="M-24 -14 L-48 -40"/><path d="M-26 0 L-52 -2"/><path d="M-24 12 L-48 36"/>
+      </g>
+      <ellipse rx="26" ry="44" fill="#c0583a"/>
+      <path d="M-18 -30 Q0 -44 18 -30 L12 -8 Q0 0 -12 -8Z" fill="#2c1b14"/>
+      <text y="110">Adult female</text>
+    </g>
+  </g>
+  <text x="300" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Tick life stages (schematic)</text>
+</svg>
