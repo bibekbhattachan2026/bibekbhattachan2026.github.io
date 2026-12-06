@@ -176,7 +176,7 @@
     }
     /* Frame containing each pair of images */
     .research-slideshow {
-      position: relaitve;
+      position: relative;
       height: 190px;
       margin: 16px 0;
       overflow: hidden;
@@ -187,8 +187,8 @@
     .research-slide {
       position: absolute;
       inset: 0;
-      width: 100%
-      height: 100%
+      width: 100%;
+      height: 100%;
       object-fit: cover;
     }
     /* The first image remains underneath */
@@ -215,7 +215,7 @@
     }
     /* Pause all slideshows when this class is present */
     .slideshows-paused .slide-two {
-      animation-play-state: pause;
+      animation-play-state: paused;
     }
     /* Appearance of the pause/resume button */
     .slideshow-toggle {
@@ -306,7 +306,7 @@
       <div class="cards">
         <article class="card">
           <h3>Host–pathogen interactions</h3>
-          <div class="reserch-slideshow">
+          <div class="research-slideshow">
             <img
               class="research-slide slide-one"
               src="host-1.jpg"
@@ -351,7 +351,7 @@
 
         <article class="card">
           <h3>Molecular and protein science</h3>
-          <div class="reserach-slideshow">
+          <div class="research-slideshow">
             <img
               class="research-slide slide-one"
               src="protein-1.jpg"
