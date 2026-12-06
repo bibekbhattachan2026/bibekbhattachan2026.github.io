@@ -174,6 +174,76 @@
         scroll-behavior: auto;
       }
     }
+    /* Frame containing each pair of images */
+    .research-slideshow {
+      position: relaitve;
+      height: 190px;
+      margin: 16px 0;
+      overflow: hidden;
+      border-radius: 8px;
+      background: #e6edf3
+    }
+    /* Shared appearance of both images */
+    .research-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%
+      height: 100%
+      object-fit: cover;
+    }
+    /* The first image remains underneath */
+    .slide-one {
+      z-index: 1;
+    }
+    /* The second image fades in and out above it */
+    .slide-two {
+      z-index: 2;
+      opacity: 0;
+      animation: research-fade 10s linear infinite;
+    }
+    /* One complete cycle lasts 10 seconds */
+    @keyframes research-fade {
+      0%, 40% {
+        opacity: 0;
+      }
+      50%, 90% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+    /* Pause all slideshows when this class is present */
+    .slideshows-paused .slide-two {
+      animation-play-state: pause;
+    }
+    /* Appearance of the pause/resume button */
+    .slideshow-toggle {
+      margin-bottom: 18px;
+      padding: 8px 14px;
+      font: inherit;
+      color: var(--navy);
+      background: white;
+      border: 1px solid var(--navy);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .slideshow-toggle:focus-visible {
+      outline: 3px solid #e6a700;
+      outline-offset: 3px;
+    }
+    /* Show a static image for visitors requesting reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .slide-two {
+        animation: none;
+        opacity: 0;
+      }
+
+      .slideshow-toggle {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -224,6 +294,14 @@
 
     <section id="research">
       <h2>Research interests</h2>
+      <button
+        type="button"
+        id="slideshow-toggle"
+        class="slideshow-toggle"
+        aria-pressed="false"
+        >
+        Pause image slideshows
+        </button>
 
       <div class="cards">
         <article class="card">
@@ -231,12 +309,12 @@
           <div class="reserch-slideshow">
             <img
               class="research-slide slide-one"
-              src="Tick_image_generation.jpg"
+              src="host-1.jpg"
               alt="First illustration of host-pathogen reserach"
               >
             <img
               class="research-slide slide-two"
-              src="Galectin_4_image_generation.jpg"
+              src="host-2.jpg"
               alt="second illustration of host-pathogen research"
             >
           </div>
@@ -254,12 +332,12 @@
           <div class="research-slideshow">
             <img
               class="research-slide slide-one"
-              src="Tick_image_generation.jpg"
+              src="vector-1.jpg"
               alt="First illustration of vector-associated biology"
             >
             <img
               class="research-slide slide-two"
-              src="Borrelia_image_generation.jpg"
+              src="vector-2.jpg"
               alt="Second illustration of vector-associated biology"
             >
           </div>
@@ -273,6 +351,18 @@
 
         <article class="card">
           <h3>Molecular and protein science</h3>
+          <div class="reserach-slideshow">
+            <img
+              class="research-slide slide-one"
+              src="protein-1.jpg"
+              alt="First illustration of molecular and protein research"
+              >
+            <img
+              class="research-slide slide-two"
+              src="protein-2.jpg"
+              alt="Second illustration of molecular and protein research"
+              >
+          </div>
           <p>
             Applying molecular biology, gene-expression analysis,
             and recombinant protein approaches to biological questions.
@@ -313,5 +403,20 @@
       <small>© 2026 Bibek Bhattachan</small>
     </div>
   </footer>
+  <script>
+  const toggleButton = document.getElementById("slideshow-toggle");
+
+  toggleButton.addEventListener("click", function () {
+    const isPaused = document.body.classList.toggle(
+      "slideshows-paused"
+    );
+
+    toggleButton.textContent = isPaused
+      ? "Resume image slideshows"
+      : "Pause image slideshows";
+
+    toggleButton.setAttribute("aria-pressed", String(isPaused));
+  });
+</script>
 </body>
 </html>
