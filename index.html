@@ -281,6 +281,61 @@
     height: 150px;
   }
 }
+    /* Numbered list of publications */
+.publication-list {
+  margin: 0;
+  padding-left: 26px;
+}
+
+/* Individual publication entry */
+.publication {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Avoid extra space above the first paper */
+.publication:first-child {
+  padding-top: 0;
+}
+
+/* Remove the divider beneath the last paper */
+.publication:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Article title */
+.publication-title {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* Author list */
+.publication-authors {
+  margin: 0 0 6px;
+}
+
+/* Highlight your name */
+.publication-me {
+  font-weight: 700;
+}
+
+/* Journal, year, and other citation details */
+.publication-details {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+/* Link spacing and long-address handling */
+.publication-links {
+  margin: 0;
+}
+
+.publication a {
+  overflow-wrap: anywhere;
+}
   </style>
 </head>
 
@@ -424,9 +479,26 @@
 
     <section id="publications">
       <h2>Publications</h2>
-      <p class="note">
-        A selected publication list and links will be added shortly.
+
+      <ol class="publication_list">
+
+        <li class="publication">
+          <h3 class="publication-title">
+        IL36γ signaling promotes mammalian anti-tick immunity
+          </h3>
+          
+        
+      <p class="publication-authors">
+        Chrysoula Kitsou, Vipin Singh Rana, Min Zhang, Bibek Bhattachan, Preeti Singh, Kamoltip Promnares, Kruthi Vavilikolanu, Shraboni Dutta, Shelby D Foor, Sandhya Bista, Sarai Araujo-Aris, Xuran Zhuang, Alexis A Smith, Ana M Aransay, José Luis Lavín, David Ray, Travis C Glenn, John Stephen Dumler, Juan Anguita, Brant C Faircloth, Utpal Pal
       </p>
+
+          <p class="publication-details">
+            <cite>Proceedings of the National Academy of Sciences</cite>
+            . 2026 . 123, 43
+          </p>
+          https://www.pnas.org/doi/abs/10.1073/pnas.2630481123
+        </li>
+      </ol>
     </section>
 
     <section id="cv">
